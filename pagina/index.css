@@ -1,0 +1,92 @@
+:root {
+  --bg: #0f1419;
+  --panel: #161b22;
+  --text: #e6edf3;
+  --muted: #9da7b3;
+  --primary: #2ea043;
+  --primary-contrast: #08110a;
+  --border: #30363d;
+  --accent: #58a6ff;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px 64px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.25);
+}
+
+.card.center { text-align: center; }
+
+h1 { font-size: 1.5rem; margin: 0 0 8px; }
+p { margin: 0 0 12px; }
+.muted { color: var(--muted); font-size: 0.95rem; }
+
+.form { margin-top: 16px; display: grid; gap: 10px; }
+.label { color: var(--muted); font-size: 0.9rem; }
+.input {
+  background: #0b0f14;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+.input:focus { outline: 2px solid var(--accent); border-color: var(--accent); }
+
+.btn {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: #0b0f14;
+  color: var(--text);
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.btn.primary {
+  background: var(--primary);
+  border-color: #2b9a41;
+  color: #ffffff;
+}
+.btn:hover { filter: brightness(1.05); }
+
+.inline { display: inline-block; margin-right: 8px; }
+.actions { margin-top: 12px; }
+.actions.center { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
+
+.console {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  background: #0b0f14;
+  color: #d1d7de;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+  margin: 12px 0 16px;
+}
+.console .line { white-space: pre-wrap; }
+
+.saludo { margin-top: 6px; font-weight: 600; }
+.pregunta { font-size: 1.05rem; }
+
+.emoji { font-size: 56px; margin-bottom: 8px; }
+.subtitle { color: var(--muted); font-weight: 600; margin: 6px 0 12px; }
+
+.link { color: var(--accent); text-decoration: none; }
+.link:hover { text-decoration: underline; }
